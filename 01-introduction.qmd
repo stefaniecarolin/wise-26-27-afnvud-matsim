@@ -1,17 +1,24 @@
 
 ---
-title: "MATSim – Transport Systems & Data Science"
-subtitle: "Winter Semester 2026/27"
+title: "Introduction"
+subtitle: "MATSim Berlin scenario"
 ---
 
-Welcome to the course materials for **Current Research Topics: Sustainable Transport Systems and Data Science**, Winter Semester 2026/27.
+::: {.callout-note title="Getting started"}
+In this session of the course, you have two tasks:
 
-## MATSim and sustainable transport
+1. Investigate a MATSim simulation and analyse its output files on the [Data Analysis](02-data-analysis.html) page.
+2. Explore example visualizations and develop an idea of your own on the [Data Exploration](04-matsim-output-data-exploration.html) page.
+:::
 
-These materials use the Berlin MATSim scenario to explore how agent-based models represent transport systems. The exercises focus on travel patterns, modal split, trip and leg characteristics, and attributes of the simulated population.
+## Simulation output files
 
-## Getting started
+Browse the [Berlin MATSim scenarios](https://svn.vsp.tu-berlin.de/repos/public-svn/matsim/scenarios/countries/de/berlin/) to access the simulation files. For this course, use the [calibrated 3% Berlin v7.1 run](https://svn.vsp.tu-berlin.de/repos/public-svn/matsim/scenarios/countries/de/berlin/berlin-v7.1/calibrated-3pct/output/).
 
-Start with [Data Analysis](02-data-analysis.html) to investigate the simulation and its output files. Then visit [Data Exploration](04-matsim-output-data-exploration.html) to explore example visualizations and develop an idea of your own.
+## Prerequisites
 
-Use Via to visualize the simulation. For the CSV analysis, work with the software of your choice, such as Python or a spreadsheet application.
+Before you begin, install the following software:
+
+- **Via** for visualizing MATSim output files
+- **Visual Studio Code** for analysing CSV data and creating your own visualizations
+
