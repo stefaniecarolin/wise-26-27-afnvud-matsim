@@ -4,7 +4,7 @@ subtitle: "MATSim Berlin scenario"
 ---
 
 ::: {.callout-note title="Your task"}
-Placeholder: task instructions will be added here.
+Explore the two visualizations below. Then choose a question about the Berlin MATSim simulation and create a visualization that helps answer it. Use the supplied output data, and include a title and a short explanation of what your visualization shows.
 :::
 
 Explore these visualizations of the supplied Berlin MATSim outputs. Use them as starting points to identify patterns and ask questions about the simulation.
@@ -13,7 +13,7 @@ Explore these visualizations of the supplied Berlin MATSim outputs. Use them as 
 
 <div class="data-viz-grid">
 <figure>
-<img src="output/berlin-v7.1-3pct.scorestats.png" class="data-viz-image" alt="MATSim score statistics across iterations, including average executed, worst, average-plan, and best scores.">
+<img src="images/berlin-v7.1-3pct.scorestats.png" class="data-viz-image" alt="MATSim score statistics across iterations, including average executed, worst, average-plan, and best scores.">
 <figcaption>Score statistics across iterations in the supplied run.</figcaption>
 </figure>
 

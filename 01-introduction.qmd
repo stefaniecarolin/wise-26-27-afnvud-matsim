@@ -4,20 +4,22 @@ title: "Introduction"
 subtitle: "MATSim Berlin scenario"
 ---
 
-::: {.callout-note title="Getting started"}
-In this session of the course, you have two tasks:
+### Getting started
 
+In this session of the course, we will get to know MATSim and its output data.
+
+::: {.callout-note title="Your task"}
 1. Investigate a MATSim simulation and analyse its output files on the [Data Analysis](02-data-analysis.html) page.
 2. Explore example visualizations and develop an idea of your own on the [Data Exploration](04-matsim-output-data-exploration.html) page.
 :::
 
-## Simulation output files
+### Simulation output files
 
 Browse the [Berlin MATSim scenarios](https://svn.vsp.tu-berlin.de/repos/public-svn/matsim/scenarios/countries/de/berlin/) to access the simulation files. For this course, use the [calibrated 3% Berlin v7.1 run](https://svn.vsp.tu-berlin.de/repos/public-svn/matsim/scenarios/countries/de/berlin/berlin-v7.1/calibrated-3pct/output/).
 
 ## Prerequisites
 
-Before you begin, install the following software:
+Before you begin, make sure you have the following software installed:
 
 - **Via** for visualizing MATSim output files
 - **Visual Studio Code** for analysing CSV data and creating your own visualizations

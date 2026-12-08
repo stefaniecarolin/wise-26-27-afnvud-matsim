@@ -9,3 +9,5 @@ _site/
 .Ruserdata
 /.quarto/
 **/*.quarto_ipynb
+/output/*
+!/output/README.md

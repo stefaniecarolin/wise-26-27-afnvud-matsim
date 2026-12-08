@@ -8,7 +8,7 @@ project:
     - 04-matsim-output-data-exploration.qmd
     - 05-about.qmd
   resources:
-    - output/berlin-v7.1-3pct.scorestats.png
+    - images/berlin-v7.1-3pct.scorestats.png
 
 website:
   title: "Current Research Topics: Sustainable Transport Systems and Data Science"
