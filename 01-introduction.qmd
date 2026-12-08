@@ -1,0 +1,17 @@
+
+---
+title: "MATSim – Transport Systems & Data Science"
+subtitle: "Winter Semester 2026/27"
+---
+
+Welcome to the course materials for **Current Research Topics: Sustainable Transport Systems and Data Science**, Winter Semester 2026/27.
+
+## MATSim and sustainable transport
+
+These materials use the Berlin MATSim scenario to explore how agent-based models represent transport systems. The exercises focus on travel patterns, modal split, trip and leg characteristics, and attributes of the simulated population.
+
+## Getting started
+
+Start with [Data Analysis](02-data-analysis.html) to investigate the simulation and its output files. Then visit [Data Exploration](04-matsim-output-data-exploration.html) to explore example visualizations and develop an idea of your own.
+
+Use Via to visualize the simulation. For the CSV analysis, work with the software of your choice, such as Python or a spreadsheet application.

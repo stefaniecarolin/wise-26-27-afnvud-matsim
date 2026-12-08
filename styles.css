@@ -1,0 +1,67 @@
+#toc-title {
+  margin-top: 1rem;
+}
+
+.data-viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 1.5rem;
+  align-items: start;
+  margin: 1.5rem 0;
+}
+
+.data-viz-grid figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.data-viz-image,
+.modal-share-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.modal-share-chart {
+  font-family: var(--bs-body-font-family, sans-serif);
+}
+
+.chart-title {
+  font-size: 19px;
+  font-weight: 600;
+  fill: var(--bs-body-color, #212529);
+}
+
+.chart-subtitle,
+.chart-tick,
+.chart-label,
+.chart-value {
+  font-size: 14px;
+  fill: var(--bs-body-color, #212529);
+}
+
+.chart-axis {
+  stroke: #6c757d;
+  stroke-width: 1;
+}
+
+.chart-gridline {
+  stroke: #dee2e6;
+  stroke-width: 1;
+}
+
+.chart-bar {
+  fill: #315f8a;
+}
+
+.creative-space {
+  min-height: 10rem;
+  padding: 1.25rem;
+  border: 2px dashed #9aa8b5;
+  border-radius: 0.5rem;
+  background: #f8f9fa;
+}
+
+.creative-space p {
+  margin: 0.5rem 0 0;
+}

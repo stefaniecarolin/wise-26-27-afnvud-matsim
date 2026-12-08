@@ -1,0 +1,65 @@
+---
+title: "Data Exploration"
+subtitle: "MATSim Berlin scenario"
+---
+
+::: {.callout-note title="Your task"}
+Placeholder: task instructions will be added here.
+:::
+
+Explore these visualizations of the supplied Berlin MATSim outputs. Use them as starting points to identify patterns and ask questions about the simulation.
+
+## Two examples
+
+<div class="data-viz-grid">
+<figure>
+<img src="output/berlin-v7.1-3pct.scorestats.png" class="data-viz-image" alt="MATSim score statistics across iterations, including average executed, worst, average-plan, and best scores.">
+<figcaption>Score statistics across iterations in the supplied run.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 640 370" role="img" aria-labelledby="modal-title modal-desc" class="modal-share-chart">
+<title id="modal-title">Trip modal split</title>
+<desc id="modal-desc">Share of 550,757 trips by main mode: car 28.4%, walk 27.2%, public transport 21.6%, bike 15.2%, ride 5.6%, truck 1.6%, and freight 0.3%.</desc>
+<text x="12" y="28" class="chart-title">Trip modal split</text>
+<text x="12" y="52" class="chart-subtitle">Share of 550,757 trips by main mode</text>
+<line x1="120" y1="70" x2="120" y2="333" class="chart-axis"/>
+<line x1="240" y1="70" x2="240" y2="333" class="chart-gridline"/>
+<line x1="360" y1="70" x2="360" y2="333" class="chart-gridline"/>
+<line x1="480" y1="70" x2="480" y2="333" class="chart-gridline"/>
+<text x="120" y="355" text-anchor="middle" class="chart-tick">0%</text>
+<text x="240" y="355" text-anchor="middle" class="chart-tick">10%</text>
+<text x="360" y="355" text-anchor="middle" class="chart-tick">20%</text>
+<text x="480" y="355" text-anchor="middle" class="chart-tick">30%</text>
+<text x="108" y="101" text-anchor="end" class="chart-label">car</text>
+<rect x="120" y="84" width="341" height="22" rx="3" class="chart-bar"/>
+<text x="469" y="101" class="chart-value">28.4%</text>
+<text x="108" y="138" text-anchor="end" class="chart-label">walk</text>
+<rect x="120" y="121" width="326" height="22" rx="3" class="chart-bar"/>
+<text x="454" y="138" class="chart-value">27.2%</text>
+<text x="108" y="175" text-anchor="end" class="chart-label">pt</text>
+<rect x="120" y="158" width="259" height="22" rx="3" class="chart-bar"/>
+<text x="387" y="175" class="chart-value">21.6%</text>
+<text x="108" y="212" text-anchor="end" class="chart-label">bike</text>
+<rect x="120" y="195" width="182" height="22" rx="3" class="chart-bar"/>
+<text x="310" y="212" class="chart-value">15.2%</text>
+<text x="108" y="249" text-anchor="end" class="chart-label">ride</text>
+<rect x="120" y="232" width="67" height="22" rx="3" class="chart-bar"/>
+<text x="195" y="249" class="chart-value">5.6%</text>
+<text x="108" y="286" text-anchor="end" class="chart-label">truck</text>
+<rect x="120" y="269" width="19" height="22" rx="3" class="chart-bar"/>
+<text x="147" y="286" class="chart-value">1.6%</text>
+<text x="108" y="323" text-anchor="end" class="chart-label">freight</text>
+<rect x="120" y="306" width="4" height="22" rx="2" class="chart-bar"/>
+<text x="132" y="323" class="chart-value">0.3%</text>
+</svg>
+<figcaption>Trip shares calculated from <code>output_trips.csv</code>, grouped by <code>main_mode</code>.</figcaption>
+</figure>
+</div>
+
+## Your visualization
+
+<div class="creative-space">
+<strong>Space for your idea</strong>
+<p>Placeholder: create and add your own visualization of the MATSim data here.</p>
+</div>

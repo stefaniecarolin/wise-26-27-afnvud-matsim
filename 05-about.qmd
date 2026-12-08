@@ -1,0 +1,6 @@
+---
+title: "About"
+---
+
+This website presents lecture materials for the TU Berlin course **Current Research Topics: Sustainable Transport Systems and Data Science**, first taught in the winter semester of 2026/27.
+

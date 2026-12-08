@@ -1,0 +1,1 @@
+project initiated using: ```quarto create-project . --type website```
