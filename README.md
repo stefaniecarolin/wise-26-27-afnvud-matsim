@@ -8,7 +8,8 @@ Visit the [published course website](https://stefaniecarolin.github.io/wise-26-2
 
 - [Introduction](https://stefaniecarolin.github.io/wise-26-27-afnvud-matsim/01-introduction.html)
 - [Data Analysis](https://stefaniecarolin.github.io/wise-26-27-afnvud-matsim/02-data-analysis.html)
-- [Data Exploration](https://stefaniecarolin.github.io/wise-26-27-afnvud-matsim/03-matsim-output-data-exploration.html)
+- [Quarto Exercise](https://stefaniecarolin.github.io/wise-26-27-afnvud-matsim/quarto-exercise.html)
+- [Data Exploration](https://stefaniecarolin.github.io/wise-26-27-afnvud-matsim/03-data-exploration.html)
 
 ## Simulation data
 

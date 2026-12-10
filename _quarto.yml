@@ -3,13 +3,10 @@ project:
   type: website
   render:
     - index.qmd
-    - 01-introduction.qmd
     - 02-data-analysis.qmd
-    - 03-matsim-output-data-exploration.qmd
+    - quarto-exercise.qmd
+    - 03-data-exploration.qmd
     - 04-about.qmd
-  resources:
-    - images/berlin-v7.1-3pct.scorestats.png
-
 website:
   title: "Current Research Topics: Sustainable Transport Systems and Data Science"
   search: false
@@ -22,14 +19,16 @@ website:
 
   sidebar:
     style: docked
-    title: "[WiSe 2026/27] Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften"
+    title: "Current Research Topics: Sustainable Transport Systems and Data Science"
     contents:
       - text: Introduction
-        href: 01-introduction.qmd
+        href: index.qmd
       - text: "Data Analysis"
         href: 02-data-analysis.qmd
+      - text: "Quarto Exercise"
+        href: quarto-exercise.qmd
       - text: "Data Exploration"
-        href: 03-matsim-output-data-exploration.qmd
+        href: 03-data-exploration.qmd
       - text: About
         href: 04-about.qmd
 

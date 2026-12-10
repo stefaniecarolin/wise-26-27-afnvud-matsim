@@ -1,0 +1,13 @@
+---
+title: "Quarto Exercise"
+subtitle: "MATSim Berlin scenario"
+---
+
+::: {.callout-note title="Your task"}
+Complete the tasks below and preview the website after each change.
+:::
+
+1. Change the website theme in `_quarto.yml`.
+2. Fix the broken link: [Introduction](01-introducton.html).
+3. Change the colour of hyperlinks in `styles.css`.
+10. Delete this exercise page and remove it from `_quarto.yml`.

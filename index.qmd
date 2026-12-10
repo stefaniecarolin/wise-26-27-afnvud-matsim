@@ -2,6 +2,32 @@
 title: "Introduction"
 ---
 
-<meta http-equiv="refresh" content="0; url=01-introduction.html">
+**Getting started**
 
-Redirecting to [Introduction](01-introduction.html).
+In this session, we will get to know MATSim and its output data.
+
+1. Investigate a MATSim simulation and analyse its output files on the [Data Analysis](02-data-analysis.html) page.
+2. Explore example visualizations and develop an idea of your own on the [Data Exploration](03-data-exploration.html) page.
+
+
+**Prerequisites**
+
+Before you begin, make sure you have the following software installed:
+
+- **Via** for visualizing MATSim output files
+- **Visual Studio Code** for analysing CSV data and creating your own visualizations
+
+**Simulation output files**
+
+Browse the [Berlin MATSim scenarios](https://svn.vsp.tu-berlin.de/repos/public-svn/matsim/scenarios/countries/de/berlin/) to access the simulation files. For this course, use the [calibrated 3% Berlin v7.1 run](https://svn.vsp.tu-berlin.de/repos/public-svn/matsim/scenarios/countries/de/berlin/berlin-v7.1/calibrated-3pct/output/).
+
+Download the files below and whatever you find useful to work through the analyses:
+
+- `berlin-v7.1-3pct.output_config.xml` — simulation configuration
+- `berlin-v7.1-3pct.output_network.xml` — transport network
+- `berlin-v7.1-3pct.output_events.xml` — events generated during the simulation
+- `berlin-v7.1-3pct.output_trips.csv` — trip-level results
+- `berlin-v7.1-3pct.output_legs.csv` — leg-level results
+- `berlin-v7.1-3pct.output_persons.csv` — person attributes and executed scores
+- `berlin-v7.1-3pct.scorestats.csv` — score statistics by iteration
+- `berlin-v7.1-3pct.logfile.log` — simulation log

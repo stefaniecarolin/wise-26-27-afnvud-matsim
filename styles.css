@@ -15,6 +15,11 @@
   min-width: 0;
 }
 
+.journey-map-figure,
+.density-map-figure {
+  margin: 1.5rem 0;
+}
+
 .data-viz-image,
 .modal-share-chart {
   display: block;

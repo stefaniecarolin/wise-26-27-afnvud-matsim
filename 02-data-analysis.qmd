@@ -3,62 +3,68 @@ title: "Data Analysis"
 subtitle: "MATSim Berlin scenario"
 ---
 
+
 ::: {.callout-note title="Your task"}
-Placeholder: task instructions will be added here.
+Answer the questions below. Use the supplied output data as stated in [Introduction](01-introduction.html).
 :::
 
-In this exercise, investigate a MATSim simulation and analyse its output files. Use the supplied Berlin scenario files and your preferred analysis software.
 
 ## 1. Investigate the Berlin model
 
-The simulation output files are in the `output` folder.
+### 1.1. Have a look at the output files in Via
 
-### 1.1. Explore the output in Via
+Use Via for visualization. Open the network and events files and include an Open Street Map. The relevant files are `berlin-v7.1-3pct.output_network.xml` and `berlin-v7.1-3pct.output_events.xml`.
 
-Open the network and events files in Via and include an OpenStreetMap basemap. Explore the simulated movements.
+### 1.2. General Questions
 
-### 1.2. General questions
+Answer the following questions:
 
-Use the configuration, score statistics, and log files to answer:
+1. What is the sample size of this simulation?
+2. How many agents have been simulated?
+3. What is the average score in the last iteration?
+4. What is the total amount of person kilometers travelled in the last iteration? Is it scaled up according to the sample size?
+5. What was the run time of one iteration?
 
-1. What sample share does this simulation represent? Find evidence in the scenario files rather than relying only on the file name.
-2. How many agents are included in the simulated population?
-3. What is the average executed score in the last iteration?
-4. What is the total distance travelled, in person-kilometres, in the last iteration? Is this value scaled to represent the full population? Explain your reasoning.
-5. How long did one iteration take?
+<!--
+Use `berlin-v7.1-3pct.output_config.xml`, `berlin-v7.1-3pct.scorestats.csv`, and `berlin-v7.1-3pct.logfile.log`.
+-->
 
-## 2. CSV files
-
-The `output` folder contains CSV files for a more detailed analysis. Use your preferred software, such as Python or a spreadsheet application, to investigate the questions below.
+## 2. CSV-Files
 
 ### 2.1. Trips
 
 In MATSim, a trip is a movement between activities and may contain several legs.
 
 1. What is the overall trip modal split?
-2. What is the average trip distance and travel time?
-3. What are the average distances of bike, public transport (`pt`), and car trips?
+2. How long is the average trip? Report both distance and travel time.
+3. How long is the average bike, public transport (`pt`), and car trip? Report distance and travel time.
 4. What is the average number of trips per agent?
 
-Use `berlin-v7.1-3pct.output_trips.csv` for this analysis.
+<!--
+Use `berlin-v7.1-3pct.output_trips.csv`.
+-->
 
 ### 2.2. Legs
 
-A leg is an individual movement within a trip. Each leg uses one transport mode.
+In MATSim, legs refers to the individual movements between activities. Per leg, agents can only use one mode of transport.
 
 1. What is the overall leg modal split?
-2. What are the average distances of bike, public transport (`pt`), and car legs?
-3. Plot a histogram of leg travel times for each mode.
+2. How long is the average bike, public transport (`pt`), and car leg?
+3. Plot a histogram of travel times per mode.
 
-Use `berlin-v7.1-3pct.output_legs.csv` for this analysis.
+<!--
+Use `berlin-v7.1-3pct.output_legs.csv`.
+-->
 
 ### 2.3. Persons
 
 Each person represents an agent in the simulation.
 
-1. How many agents are represented in the persons file?
+1. How many agents have been simulated?
 2. What is the average executed score?
 3. What is the average income of the agents?
-4. Create a scatter plot with income on the x-axis and executed score on the y-axis. What do you observe?
+4. Create a scatter plot with income on the x-axis and the score on the y-axis. What do you observe?
 
-Use `berlin-v7.1-3pct.output_persons.csv` for this analysis.
+<!--
+Use `berlin-v7.1-3pct.output_persons.csv`.
+-->

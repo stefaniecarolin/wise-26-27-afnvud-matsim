@@ -4,24 +4,26 @@ subtitle: "MATSim Berlin scenario"
 ---
 
 ::: {.callout-note title="Your task"}
-Explore the two visualizations below. Then choose a question about the Berlin MATSim simulation and create a visualization that helps answer it. Use the supplied output data, and include a title and a short explanation of what your visualization shows.
+Explore the visualizations below and identify which questions from the [Data Analysis](02-data-analysis.html) exercise they help answer. What's good? What could be improved? Then play around and create visualizations and make this site your own. Choose one further Berlin MATSim question and create a visualization that helps answer it. Finally, make this page beautiful.
 :::
 
-Explore these visualizations of the supplied Berlin MATSim outputs. Use them as starting points to identify patterns and ask questions about the simulation.
 
-## Two examples
+## Simulated person's trips
+
+<figure class="journey-map-figure">
+<img src="images/person-journey.svg" class="data-viz-image" alt="Eleven trips by one simulated person across the Berlin MATSim network. Colored arrows show the trip sequence by mode and connect trip endpoints with straight lines, not actual routes.">
+<figcaption>One simulated person's 11 trips, colored by mode and shown in sequence. The arrows connect trip start and end points directly; they are not the actual simulated routes. The faint background is the Berlin MATSim network.</figcaption>
+</figure>
 
 <div class="data-viz-grid">
 <figure>
-<img src="images/berlin-v7.1-3pct.scorestats.png" class="data-viz-image" alt="MATSim score statistics across iterations, including average executed, worst, average-plan, and best scores.">
-<figcaption>Score statistics across iterations in the supplied run.</figcaption>
-</figure>
 
-<figure>
+
+## Trip modal split
+
 <svg viewBox="0 0 640 370" role="img" aria-labelledby="modal-title modal-desc" class="modal-share-chart">
 <title id="modal-title">Trip modal split</title>
 <desc id="modal-desc">Share of 550,757 trips by main mode: car 28.4%, walk 27.2%, public transport 21.6%, bike 15.2%, ride 5.6%, truck 1.6%, and freight 0.3%.</desc>
-<text x="12" y="28" class="chart-title">Trip modal split</text>
 <text x="12" y="52" class="chart-subtitle">Share of 550,757 trips by main mode</text>
 <line x1="120" y1="70" x2="120" y2="333" class="chart-axis"/>
 <line x1="240" y1="70" x2="240" y2="333" class="chart-gridline"/>
@@ -55,11 +57,4 @@ Explore these visualizations of the supplied Berlin MATSim outputs. Use them as 
 </svg>
 <figcaption>Trip shares calculated from <code>output_trips.csv</code>, grouped by <code>main_mode</code>.</figcaption>
 </figure>
-</div>
-
-## Your visualization
-
-<div class="creative-space">
-<strong>Space for your idea</strong>
-<p>Placeholder: create and add your own visualization of the MATSim data here.</p>
 </div>
